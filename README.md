@@ -63,18 +63,7 @@ Harry-puttar-voicenote/
 3. Correct password → voice note plays (a hint or story element)
 4. Wrong password → a suitably dramatic rejection
 
-The password and audio file can be swapped out for any event.
-
----
-
-## Live Demo
-
-Deploy to GitHub Pages for free — takes 2 minutes:
-
-**Settings → Pages → Source: main branch**
-
-Your site goes live at:
-`https://arvoxis.github.io/Harry-puttar-voicenote`
+The password and the two audio sources (`<source>` tags in `survival.html`) can be swapped out for any event.
 
 ---
 
